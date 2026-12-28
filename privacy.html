@@ -30,34 +30,57 @@
 <main>
 <p><a href="./">← Widgetail</a></p>
 <h1>Widgetail privacy policy</h1>
-<p><em>Last updated: November 15, 2026</em></p>
-<p>Widgetail makes home screen widgets. It's built to keep your things on your
-phone.</p>
+<p><em>Last updated: December 28, 2026 (version 1.0.1)</em></p>
+<p>Widgetail makes home screen widgets. Most of what you do stays on your phone.
+Some features share things with people you invite with a code, and those
+things go through Widgetail's Firebase database (Google). This page lists all
+of it. You don't need an account to use Widgetail.</p>
 <h2>What stays on your phone</h2>
+<p>Two things can take what's in this section off your phone: a backup or save
+(described below), and sharing a picture of a widget. If you choose to share a
+widget that shows any of it, such as your calendar or step count, the people
+you share with see that picture. Numbers from Health Connect are never in it.</p>
 <ul>
-<li><strong>Photos, GIFs and video clips</strong> you add are copied into Widgetail's private
-  storage on your phone (a clip as still frames, without sound). They are
-  never uploaded.</li>
-<li><strong>Designs, profiles and settings</strong> are stored on your phone only.</li>
+<li><strong>Photos, GIFs and video clips</strong> you add to your own designs are copied into
+  Widgetail's private storage on your phone (a clip as still frames, without
+  sound). They are not uploaded, except in a Google Drive backup you turn on
+  (below). Pictures you choose to <em>send</em> to friends are listed under "What
+  leaves your phone".</li>
+<li><strong>Designs, profiles and settings</strong> are stored on your phone.</li>
 <li><strong>Step counts</strong> are read from your phone's step sensor and stored on your
-  phone only.</li>
-<li><strong>Health data (Pro, only if you connect it):</strong> health widgets read your
-  steps, distance, active calories, exercise time, sleep, resting heart rate
-  and weight from Health Connect, the place on your phone where Google Health,
-  Samsung Health, Oura and other apps keep them. Widgetail only reads
-  the kinds you allow, only to show them on your widgets, and keeps the
-  latest numbers on your phone. Health data never leaves your phone: it isn't
-  sent to us or anyone, isn't in backups, and is never used for ads. You can
-  change or remove access any time in Health Connect, or tap Disconnect in
-  Widgetail's settings.</li>
+  phone.</li>
+<li><strong>Health data (Pro, only if you connect it):</strong> health widgets and Sleep
+  Buddy read your steps, distance, active calories, exercise, sleep, resting
+  heart rate and weight from Health Connect, the place on your phone where
+  Google Health, Samsung Health, Oura and other apps keep them. Widgetail only
+  reads the kinds you allow, only to show them on your widgets, and keeps the
+  latest numbers on your phone. If you allow it, Widgetail also reads them
+  while it is closed, so widgets stay current. <strong>Health Connect data
+  stays on your phone:</strong> the numbers aren't in any backup or online save, a
+  widget you share or send a picture of shows a dash in their place, Sleep
+  Buddy shares only nights you type in by hand, and they're never used for
+  ads. You can change or remove access any time in Health Connect, or tap
+  Disconnect in Widgetail's settings.</li>
 <li><strong>Calendar events</strong> are read from your phone's calendars to show on widgets
-  you add them to. They are never copied off the phone.</li>
+  you add them to. Your calendar itself is never copied off the phone.</li>
 <li><strong>Music:</strong> music widgets read the song title, artist and cover of what's
-  playing, to show them. Nothing is stored or sent anywhere.</li>
+  playing, to show them. Nothing about the song is stored or sent anywhere.</li>
+<li><strong>Screen time and data use</strong> totals are worked out on your phone and stay
+  there.</li>
+<li><strong>Contacts:</strong> birthdays are read from your contacts to show them. For a
+  contacts widget, the name, number and photo of each person you pick are kept
+  with that widget on your phone. Your contact list is never sent anywhere.</li>
+<li><strong>To-do lists</strong> and their history stay on your phone, unless you share a
+  list (below).</li>
 <li><strong>Backups and shared designs</strong> are files you choose to create and send. They
   go only where you send them.</li>
 </ul>
 <h2>What leaves your phone</h2>
+<p>Most of this section is off until you use the feature. What happens without
+you turning it on: the online save, invite records, usage counts, downloads of
+new themes, and ads in the free version. Where it says "anonymous ID", that is
+a random ID made by Firebase's anonymous sign-in: it holds no name, email or
+phone number.</p>
 <ul>
 <li>
 <p><strong>Google Drive backup (Pro, only if you turn it on):</strong> Widgetail saves a
@@ -65,111 +88,238 @@ phone.</p>
   Drive, in a hidden folder that only Widgetail can open (Drive's "app data"
   folder). It uses your Drive storage. Widgetail asks Google only for access
   to that folder, never to your other files, and we never see the backups:
-  they go straight from your phone to your Drive. Turning backup off stops
-  new backups; to delete the old ones, remove Widgetail's data in Google
-  Drive's settings (Manage apps).</p>
+  they go straight from your phone to your Drive. Health data is never in it.
+  Turning backup off stops new backups; to delete the old ones, remove
+  Widgetail's data in Google Drive's settings (Manage apps).</p>
 </li>
 <li>
-<p><strong>Couple photos and doodles (Pro):</strong> a photo or doodle you send to your
-  person is stored, small and in place of the last one you sent, in the
-  same database as couple notes, where only the two paired phones can read it.</p>
+<p><strong>Your phone's own backup:</strong> if backup is on in your phone's settings,
+  Android includes Widgetail's settings and data (your designs, to-do lists,
+  trackers and so on, and the photo of a live wallpaper) in your phone's
+  backup in your Google account. Your widget photos, pictures from friends,
+  step counts and Health Connect data are left out of it. Google keeps that
+  backup, we can't see it, and you can turn it off in your phone's settings.</p>
 </li>
 <li>
-<p><strong>Friend groups:</strong> if you start or join a friend group, your chosen name, an
-  anonymous ID, and the latest photo and caption you send are stored in
-  Widgetail's Firebase database (Google), in place of the last one you sent,
-  so the group's phones can show it. Only people in the group can see them.
-  Leaving the group removes them.</p>
+<p><strong>Things you send to friends.</strong> Each of these works with a code you share
+  with the people you choose. What you send is stored in Widgetail's Firebase
+  database (Google) with your chosen name and an anonymous ID, and only people
+  who joined with that code can read it. Leaving takes your part down, except
+  where it says otherwise below. If someone takes you off, your anonymous ID
+  is kept with that group so the same code doesn't let you back in.</p>
+<ul>
+<li><strong>Friend groups:</strong> the latest photo and caption you send (a new one
+replaces the last).</li>
+<li><strong>Pin boards:</strong> the pictures you make (photos, drawings, stickers, words)
+for your friends' Pin widgets.</li>
+<li><strong>Sharing widgets:</strong> pictures of the widgets you choose to share, as they
+look on your phone and updated as they change, a tracker's name and
+today's count if you share one, a short status, labels, reactions and
+nudges. The picture shows whatever that widget shows.</li>
+<li><strong>Taps:</strong> your container, how full it is, and when you tapped.</li>
+<li><strong>What you up to? boards:</strong> your status (an emoji, a few words and an
+optional note) until it runs out or you end it, the picture you pick, and
+replies and reactions. If you switch on automatic statuses, your phone puts
+one up for things like a low battery, music playing (not which song),
+charging or arriving at one of your places. If you choose to share your
+history, the board also sees your past statuses for the time you pick (30
+days to a year), until you turn that off or leave.</li>
+<li><strong>Synced countdowns:</strong> a countdown you share keeps its name, emoji, date,
+whether it's yearly, and the place online for friends who add it. Its
+design, photo, packing list and reminders stay on your phone.</li>
+<li><strong>Shared to-do lists:</strong> a to-do list you share: its name and its items
+(words, small steps, due dates and times, how they repeat, stars, their
+order, whether they're done, and when each was last changed), with the name
+of everyone on it. Anyone with the list's 8-character code can join, up to
+6 people, and everyone on it can add, change, check off and delete items.
+Your other lists, your history and your reminders stay on your phone.</li>
+<li>A deleted item's words are removed online. An empty mark that it was
+  deleted is kept for at least 60 days, so phones that were offline
+  delete it too.</li>
+<li>If you leave, your name comes off and the items stay with the others,
+  including ones you added. When whoever shared the list stops sharing it,
+  all of it is deleted online.</li>
+<li>Everyone keeps a copy of the list on their own phone.</li>
+<li><strong>Lets Track, mood jar, mood bubble and Sleep Buddy with friends (only the
+ones you switch on):</strong> a tracker's name, today's count and streak; how many
+of each mood are in this month's jar, or the colors in today's bubble; last
+night's length, score and buddy for nights you typed in. Friends never get
+your notes, words or times.</li>
+<li><strong>Gifts:</strong> a jar or a pet treat you give a friend, with your name.</li>
+</ul>
+</li>
+<li>
+<p><strong>Couple widgets:</strong> if you pair with someone, the hearts, notes, photos and
+  doodles you send, the memories you choose to share in Our memories (with
+  their pictures), your chosen name and an anonymous ID are stored in
+  Widgetail's Firebase database so your partner's phone can fetch them. Only
+  the two paired phones can read them. Unpairing takes them down.</p>
 </li>
 <li>
 <p><strong>Pets:</strong> a pet lives on your phone. If you raise it together with a code,
-  the pet (its name, kind, needs, hat and scene), who looked after it last,
-  and the names and anonymous IDs of the people raising it are stored in
-  Widgetail's Firebase database (Google), so everyone's phones can show it.
-  Only the people raising it can see it. So that your pets come back after
-  you reinstall Widgetail or change phones, a copy of them with their coins,
-  streak and items, your self-care logs (water, mood check-ins and gratitude
-  notes) and a note of the coin packs you bought is also stored there under a
-  random save code that only
-  your phone knows (Google keeps that code with your phone's own backup);
-  it holds no account, email or contact details, and each save replaces the
-  last. If you sign in with Google on the pet's Settings tab (optional), the
-  same copy is also kept as one small file in your own Google Drive, in the
-  hidden folder only Widgetail can open, so signing in on another phone brings
-  your pets back. That file is not on our servers; Stop saving stops it and
-  Delete my save removes it. Your game scores stay on your phone unless you join the leaderboards: then
-  the name you pick and your best score in each game are stored there for
-  other players to see, until you leave the leaderboards. If you send your
-  pet to visit someone you know, your name and your pet's name and kind are
-  stored for them until your next visit replaces it. Pet reminders are made on your phone, not sent from a
-  server.</p>
+  the pet (its name, kind, needs, hat, scene and birthday), who looked after
+  it last, notes you leave on it, each person's mood and phone battery level
+  (only if they switch that on), birthday (day and month, if they add it) and
+  when they last had the pet open, and the names and anonymous IDs of the
+  people raising it are stored in Widgetail's Firebase
+  database, so everyone's phones can show it. Only the people raising it can
+  see it. If you send your pet to visit someone, or challenge them to beat a
+  score, your name, your pet's name and kind (or the game and score) are
+  stored for them until they open it or a new one replaces it.</p>
 </li>
 <li>
-<p><strong>Invites:</strong> to give you and your friends a free week of Pro, Widgetail
-  stores in its Firebase database a scrambled code made from your phone's
-  Android ID (a one-way hash: it can't be turned back into the ID, and it
-  says nothing about who you are), your 6-letter invite code, an anonymous
-  ID, and when an invite was used. It's used only to count friends who
-  joined and to stop the same phone using an invite twice. If you were
-  invited, Google Play tells Widgetail which invite link you came from.</p>
+<p><strong>Leaderboards and the weekly tournament (optional, needs Google sign-in):</strong>
+  the name on your Google account (first name and last initial) and your best
+  score in each game are stored for other players to see, until you leave the
+  leaderboards. With them goes a scrambled mark made from your Google account
+  (a one-way hash), so the same player on two phones shows once. Without
+  signing in, nothing is posted. If the app's anonymous sign-in is ever lost
+  (for example after a long time offline or after clearing the app's data),
+  your scores are posted again under the new sign-in, and scores posted under
+  the old one can no longer be taken down from the phone. Email
+  widgetly.support@gmail.com and they will be deleted within 30 days.</p>
 </li>
 <li>
-<p><strong>Usage counts:</strong> Widgetail counts how many times a day features are used
-  (for example "a friend photo was sent", "the Pro page was opened" or "the app
-  crashed, with this kind of error"),
-  added up across everyone, in Widgetail's Firebase database. The counts have
-  no ID, name, photo or anything else about you or your phone.</p>
+<p><strong>Online save:</strong> so that your pets, Lets Track, mood jar, mood bubble, Taps
+  streak and Sleep Buddy come back after you reinstall Widgetail or change
+  phones, a copy of them (with the notes and words you add to moods, your
+  pets' coins, streak and items, your self-care logs such as water, mood
+  check-ins and gratitude notes, your Taps streak, freezes, awards and looks,
+  the Sleep Buddy nights you typed in by hand with its coins, badges and
+  outfits and the days they were earned, a note of the coin packs you bought, and, for about 60 days, a list of which
+  of your phones was paid which daily reward, so a reward isn't paid twice) is
+  stored in Widgetail's Firebase database under a random save code that only
+  your phone knows (Google keeps that code with your phone's own backup). It
+  holds no account, email or contact details, and each save replaces the last.
+  It's kept until you delete it. Keep your save code to yourself: anyone who
+  has it could load the save. Health Connect numbers are never in it, though
+  a Sleep Buddy badge or coins may have been earned by a night from your sleep
+  app. If you sign in with Google on the pet's Settings tab (optional), the same copy is also
+  kept as one small file in your own Google Drive, in the hidden folder only
+  Widgetail can open. Stop saving stops it and Delete my save removes it.</p>
+</li>
+<li>
+<p><strong>Worlds (location with friends):</strong> only if you start or join a world and
+  turn on location. The people in that world (up to 20, each let in with the
+  world's code) see you on their globe and widget; only they can read it.</p>
+<ul>
+<li>With <strong>Nearby area</strong>, only your position rounded to about 10 km is sent,
+and the town's name is looked up from that rounded spot.</li>
+<li>With <strong>Exact</strong>, your exact position is sent, and also the places you
+stayed at over the last week (where and for how long), so friends in that
+world can see where you've been. Older stays are deleted. Switching to
+Nearby area, pausing or leaving takes the week's places and your last
+check-in down. Exact also
+sends how long you've been where you are, whether you're on the move, the
+place you set as heading to, and the place name when you check in (with
+Nearby area, a check-in sends only the town).</li>
+<li>With either, the world also sees your chosen name, an anonymous ID, the
+town's name (looked up by Android's own place-name service), your local
+time, the weather there, your battery level, the emoji or small photo you
+pick for your pin, any hello you send, and, with Exact, the name of a
+saved place of yours when you're at it (such as "Home"). Saved places you
+share with a world (name, emoji and position) belong to that world's list:
+they stay there, also after you leave or use "Delete my online data",
+until you or someone else in it removes them. To take one down, remove it
+before you leave.</li>
+<li>If you allow location "all the time", your place is also refreshed about
+every 15 minutes while the app is closed; otherwise only when the app is
+open. Pausing takes your place down; leaving the world removes you.
+Widgetail doesn't use your location for ads or anything else.</li>
+<li>To get the weather, your place rounded to about 10 km is sent to
+Open-Meteo. The globe's map pictures come from Mapbox (mapbox.com), or
+OpenStreetMap in test builds, and satellite pictures from NASA's public
+imagery service (gibs.earthdata.nasa.gov). Those servers see your IP
+address and which part of the globe you're looking at, not your location.</li>
+</ul>
 </li>
 <li>
 <p><strong>Weather:</strong> if you add a weather widget, Widgetail sends the coordinates of
   the city you picked (not your location) to Open-Meteo (open-meteo.com) to
   get the forecast. Searching for a city sends the name you type to
-  Open-Meteo's geocoding service. See Open-Meteo's terms for how they handle
-  requests.</p>
+  Open-Meteo's geocoding service.</p>
 </li>
 <li>
-<p><strong>Couple widgets:</strong> if you pair with someone, the hearts and notes you send,
-  your chosen name and an anonymous ID are stored in Widgetail's Firebase
-  database (Google) so your partner's phone can fetch them. Only the two
-  paired phones can read them. Unpairing stops it.</p>
+<p><strong>Invites:</strong> to give you and your friends a free week of Pro, Widgetail
+  gives each phone an invite code when the app is opened. It stores in its
+  Firebase database a scrambled code made from your phone's Android ID (a
+  one-way hash: it can't be turned back into the ID, and it says nothing about
+  who you are), your 6-letter invite code, an anonymous ID, and when an invite
+  was used. It's used only to count friends who joined and to stop the same
+  phone using an invite twice. If you were invited, Google Play tells
+  Widgetail which invite link you came from. These invite records are kept
+  even after you use "Delete my online data", so the same phone can't claim
+  the free week again.</p>
+</li>
+<li>
+<p><strong>Usage counts:</strong> Widgetail counts how many times a day features are used
+  (for example "a friend photo was sent", "the Pro page was opened" or "the
+  app crashed, with this kind of error"), added up across everyone, in
+  Widgetail's Firebase database. The counts have no ID, name, photo or
+  anything else about you or your phone.</p>
 </li>
 <li>
 <p><strong>Bug reports and ideas:</strong> if you send a report from Help, it includes what
-  you typed (name, email and message) and details about the app and your phone
-  to help fix problems: app version, phone model, Android version, language,
-  screen size, which Widgetail widgets you use, which permissions Widgetail has,
-  and, for bug reports, the technical details of the app's last crash. It
-  never includes your photos, contacts, calendar events or anything shown on
-  your widgets. Reports are delivered to the developer by email through
-  Formspree (formspree.io), used only to answer you and fix the app. You can
-  send two a day.</p>
+  you typed (name, email and message) and details to help fix problems: app
+  version, phone model, Android version, language, screen size, which
+  Widgetail widgets you use and their names, which permissions Widgetail has,
+  and, for bug reports, the technical details of the app's last crash or
+  freeze, problems the app recovered from, and the app's own recent technical
+  log messages. Reports can also be sent from the "Something went wrong"
+  message after a crash, only when you tap Send report. They never include
+  your photos, contacts, calendar events, health data or what's shown on your
+  widgets. Reports are delivered to the developer by email through Formspree
+  (formspree.io), used only to answer you and fix the app.</p>
 </li>
 <li>
-<p><strong>Theme links:</strong> when you send a theme as a link, the link holds only the
-  theme's name, or for a theme made from your photo, its colors, font and
-  quote style. The photo itself never leaves your phone. Opening a link
-  loads a page on GitHub Pages (github.io), which, like any website, sees
-  your IP address.</p>
+<p><strong>Reporting someone:</strong> if you report something another person shared, the
+  report holds that person's name and anonymous ID, the group's code, the
+  words that went with it (not the picture), where it's stored, your reason
+  and your own anonymous ID. It's sent the same way, and used only to look
+  into it. The developer can then remove what was shared and stop that person
+  from sharing.</p>
+</li>
+<li>
+<p><strong>Designs sent to the gallery:</strong> if you choose Submit to the gallery, the
+  design (its layers, colors and words, never your own photos), the name you
+  give it, how you'd like to be credited, anything you add, the app's version
+  number and that you agreed to the submission terms are sent to the
+  developer by email through Formspree. No details about your phone are sent
+  with a design.</p>
+</li>
+<li>
+<p><strong>Theme links:</strong> a theme link holds only the theme's name, or for a theme
+  made from your photo, its colors, font and quote style. The photo never
+  leaves your phone. Opening a link loads a page on GitHub Pages (github.io),
+  which, like any website, sees your IP address.</p>
+</li>
+<li>
+<p><strong>New themes and designs:</strong> Widgetail downloads new templates, themes,
+  wallpapers and offers from GitHub (raw.githubusercontent.com). Nothing about
+  you is sent, but GitHub, like any website, sees your IP address.</p>
 </li>
 <li>
 <p><strong>Ads (free version only):</strong> the free version shows ads from Google AdMob:
   a small banner on some screens, an occasional full-screen ad, and videos
-  you choose to watch to unlock a theme. AdMob may collect your phone's
+  that play only if you choose to watch one for a reward, such as coins, an
+  extra gift or trying a theme. AdMob may collect your phone's
   advertising ID, approximate location from your IP address and how you
   interact with ads, to show and measure ads and prevent fraud, as described
   in Google's policy (policies.google.com/technologies/partner-sites). In the
-  EU, UK and Switzerland you're asked for consent first, and you can change
-  it under Settings, Ad privacy choices. You can reset or delete your
-  advertising ID in your phone's settings. Widgetail Pro has no ads, and
-  nothing goes to AdMob.</p>
+  EU, UK and Switzerland you're asked for consent first, and you can change it
+  under Settings, Ad privacy choices. You can reset or delete your advertising
+  ID in your phone's settings. Widgetail Pro has no ads, and nothing goes to
+  AdMob.</p>
 </li>
 <li>
-<p><strong>Purchases:</strong> Widgetail Pro is bought through Google Play, which handles
-  payment. Widgetail only learns whether you have Pro, never your payment
-  details.</p>
+<p><strong>Purchases:</strong> Widgetail Pro and coin packs are bought through Google Play,
+  which handles payment. Widgetail only learns what you bought, never your
+  payment details. If you raise a pet with others, the app also notes for them
+  whether you have Pro.</p>
 </li>
 </ul>
-<p>That's all. Widgetail has no accounts, and no analytics beyond the anonymous usage counts above.</p>
+<p>Widgetail needs no account (signing in with Google is optional), sells no data, and has no analytics beyond the
+anonymous usage counts above.</p>
 <h2>Permissions</h2>
 <p>Each is asked for only when you turn on the feature that needs it:</p>
 <ul>
@@ -177,31 +327,60 @@ phone.</p>
   pick. Only if you use an "On this day" widget, Widgetail also asks to read
   your photos, to find ones taken on today's date in earlier years. They're
   shown on the widget and never copied or sent anywhere.</li>
+<li><strong>Location:</strong> only if you turn on location in Worlds, to show the people in
+  your world where you are. "All the time" access is optional and asked for
+  separately; it keeps your place current while the app is closed.</li>
 <li><strong>Calendar:</strong> to show your events on calendar widgets.</li>
 <li><strong>Physical activity:</strong> to count steps for step widgets.</li>
-<li><strong>Internet:</strong> for weather.</li>
+<li><strong>Health Connect (Pro):</strong> to show the health numbers you pick, as above.</li>
 <li><strong>Notification access:</strong> only if you add a music widget. Android shares
   what's playing only with apps that have this access. Widgetail uses it for
   media controls only and never reads your notifications.</li>
-<li><strong>Usage access:</strong> only if you add a screen time or data use widget, to
-  total today's screen time and data. It never leaves your phone.</li>
+<li><strong>Usage access:</strong> only if you add a screen time or data use widget.</li>
 <li><strong>Contacts:</strong> only if you add a birthdays widget, to read the birthdays
-  saved in your contacts. Nothing is copied or sent anywhere.</li>
-<li><strong>Notifications:</strong> for to-do reminders you set, news about new themes and
-  widgets, and a reminder before a free trial ends. Each kind can be turned
-  off in Settings.</li>
+  saved in your contacts, or a contacts widget, to show the photo of each
+  person you pick. Your contact list is never sent anywhere.</li>
+<li><strong>Notifications:</strong> for reminders you set, pet and friend updates, news about
+  new themes and widgets, and a reminder before a free trial ends. Each kind
+  can be turned off in Settings.</li>
+<li><strong>Alarms:</strong> so reminders and clocks go off on time.</li>
 <li><strong>Apps on your phone:</strong> shortcut widgets list your apps so you can pick one
   to open.</li>
+<li><strong>Internet:</strong> for weather, friends' features, backups and ads.</li>
 </ul>
 <h2>Ratings</h2>
 <p>Once, after you've set up a few widgets, Widgetail may ask Google Play to show
-its rating card. Google Play shows it (or not) and handles your rating;
-Widgetail never sees it.</p>
+its rating card. Google Play handles your rating; Widgetail never sees it.</p>
+<h2>Children</h2>
+<p>Widgetail is not made for children under 13.</p>
 <h2>Deleting your data</h2>
-<p>Everything on your phone is deleted when you uninstall Widgetail. Leaving a shared pet removes you from it. To have your
-couple messages, a shared pet or a report you sent deleted, ask through Help in the app (or
-email widgetly.support@gmail.com) and they'll be deleted within
-30 days.</p>
+<ul>
+<li><strong>Everything at once:</strong> Settings, Your online data, <strong>Delete my online
+  data</strong> leaves every friend group, pin board, sharing room, Taps room,
+  status board, world, shared pet and pair (with the memories shared in it),
+  deletes the to-do lists and countdowns you shared, takes you off to-do lists
+  others shared, takes your game scores down, takes back
+  visits and challenges you sent, and deletes your online save. What is on
+  your phone stays. If you're offline or the app is closed before it's done,
+  the rest is finished later.</li>
+<li><strong>What is kept:</strong> the invite records described above, so the same phone
+  can't claim the free week twice. They hold nothing about who you are. Also:
+  items you added to someone else's shared to-do list and places you shared
+  with a world stay with those groups, copies people already have on their
+  phones stay there, and your anonymous ID can stay with a to-do list you left
+  or a group you were taken off, until it ends.</li>
+<li><strong>One thing at a time:</strong> leaving a group, board, world, pet or shared to-do
+  list, stopping sharing a to-do list, unpairing,
+  leaving the leaderboards and Delete my save each take that part down.
+  Scores posted under an earlier sign-in that has since been lost can't be
+  taken down from the phone; ask by email (below).</li>
+<li><strong>On your phone:</strong> uninstalling Widgetail deletes everything on the phone,
+  but not what is online. To delete that too, use Delete my online data
+  before you uninstall.
+  Google Drive backups are deleted from Google Drive's settings (Manage apps).</li>
+<li><strong>Reports:</strong> to have a report you sent, or anything else, deleted, email
+  widgetly.support@gmail.com and it will be deleted within 30 days.</li>
+</ul>
 <h2>Contact</h2>
 <p>Questions: use Help in the app, or email widgetly.support@gmail.com.</p>
 <footer><p>Widgetail Studio is the app studio of UniversalGoodsAndProducts LLC, Raleigh, North Carolina, USA.</p></footer>
